@@ -4528,6 +4528,27 @@
       "title": "Simultaneous 3D acoustic modulation and imaging of proton-induced nanodroplet vaporization for proton therapy monitoring",
       "url": "http://arxiv.org/abs/2611.10757v1",
       "sent_at": "2026-11-11T02:54:24.235298+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.10814v1",
+      "source": "arxiv",
+      "title": "A Bussgang-based Latent Lifting Method: Discrete RIS Channel Estimation and Beamforming",
+      "url": "http://arxiv.org/abs/2611.10814v1",
+      "sent_at": "2026-11-30T03:33:55.993538+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.10589v1",
+      "source": "arxiv",
+      "title": "Intelligent Reflecting Surface for ISAC: From Beamforming to Joint Design With Surface Orientation",
+      "url": "http://arxiv.org/abs/2611.10589v1",
+      "sent_at": "2026-11-30T03:33:55.993538+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.10142v1",
+      "source": "arxiv",
+      "title": "Towards in vivo photon dosimetry using radiation-sensitive mixed-core ultrasound phase-change contrast agents",
+      "url": "http://arxiv.org/abs/2611.10142v1",
+      "sent_at": "2026-11-30T03:33:55.993538+00:00"
     }
   ]
 }
