@@ -4549,6 +4549,41 @@
       "title": "Towards in vivo photon dosimetry using radiation-sensitive mixed-core ultrasound phase-change contrast agents",
       "url": "http://arxiv.org/abs/2611.10142v1",
       "sent_at": "2026-11-30T03:33:55.993538+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.39080v1",
+      "source": "arxiv",
+      "title": "PAUSCT: A Discrete-Adjoint Framework for Iterative Full-Wave Image Reconstruction in Ultrasound and Photoacoustic Computed Tomography",
+      "url": "http://arxiv.org/abs/2611.39080v1",
+      "sent_at": "2026-12-01T12:07:19.681916+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.39684v1",
+      "source": "arxiv",
+      "title": "\\textsc{PRCA-Net}: A Physics-Restored Cross-Attention Network for Breast Ultrasound Lesion Classification",
+      "url": "http://arxiv.org/abs/2611.39684v1",
+      "sent_at": "2026-12-01T12:07:19.681916+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.38584v1",
+      "source": "arxiv",
+      "title": "EchoACE: Action-Centric Embodied Echocardiography Foundation Model",
+      "url": "http://arxiv.org/abs/2611.38584v1",
+      "sent_at": "2026-12-01T12:07:19.681916+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.41753v1",
+      "source": "arxiv",
+      "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
+      "url": "http://arxiv.org/abs/2611.41753v1",
+      "sent_at": "2026-12-01T12:07:19.681916+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.40665v1",
+      "source": "arxiv",
+      "title": "An intact blood-wall interface as a transport readout of ejection fraction in echocardiography",
+      "url": "http://arxiv.org/abs/2611.40665v1",
+      "sent_at": "2026-12-01T12:07:19.681916+00:00"
     }
   ]
 }
