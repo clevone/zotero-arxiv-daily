@@ -4654,6 +4654,41 @@
       "title": "Suppression of hepatic blood signal for high-resolution multifrequency MR elastography of the liver",
       "url": "http://arxiv.org/abs/2612.05822v1",
       "sent_at": "2026-12-04T11:24:01.812598+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.06082v1",
+      "source": "arxiv",
+      "title": "Foundation Model-Enhanced Reliability-Aware Hierarchical Multiple Instance Learning for Lung Ultrasound Diagnosis",
+      "url": "http://arxiv.org/abs/2612.06082v1",
+      "sent_at": "2026-12-05T04:33:27.440104+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.04794v1",
+      "source": "arxiv",
+      "title": "Observability-Aware Surface-Driven Liver Navigation: Calibrated Per-Target Certificates and Sensing Decisions",
+      "url": "http://arxiv.org/abs/2612.04794v1",
+      "sent_at": "2026-12-05T04:33:27.440104+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.04843v1",
+      "source": "arxiv",
+      "title": "EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation",
+      "url": "http://arxiv.org/abs/2612.04843v1",
+      "sent_at": "2026-12-05T04:33:27.440104+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.04805v1",
+      "source": "arxiv",
+      "title": "LaMT: Layered Multibeam Transmission for Thousand-Beam LEO Satellite Communications",
+      "url": "http://arxiv.org/abs/2612.04805v1",
+      "sent_at": "2026-12-05T04:33:27.440104+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.05806v1",
+      "source": "arxiv",
+      "title": "In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions",
+      "url": "http://arxiv.org/abs/2612.05806v1",
+      "sent_at": "2026-12-05T04:33:27.440104+00:00"
     }
   ]
 }
