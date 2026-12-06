@@ -4689,6 +4689,27 @@
       "title": "In Vivo High-Resolution MR Elastography and Multiparametric MRI Reveal Mechano-Structural Coordination Across Human Brain Regions",
       "url": "http://arxiv.org/abs/2612.05806v1",
       "sent_at": "2026-12-05T04:33:27.440104+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.00934v1",
+      "source": "arxiv",
+      "title": "Hybrid Beamforming and Trajectory Design for Multi-static ISAC in Low-Altitude Cell-Free Networks",
+      "url": "http://arxiv.org/abs/2612.00934v1",
+      "sent_at": "2026-12-06T03:19:45.372289+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.00290v1",
+      "source": "arxiv",
+      "title": "Steering a Hive: Scale-Free Beamforming for Very Large Antenna Arrays",
+      "url": "http://arxiv.org/abs/2612.00290v1",
+      "sent_at": "2026-12-06T03:19:45.372289+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.01209v1",
+      "source": "arxiv",
+      "title": "CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning",
+      "url": "http://arxiv.org/abs/2612.01209v1",
+      "sent_at": "2026-12-06T03:19:45.372289+00:00"
     }
   ]
 }
