@@ -4710,6 +4710,27 @@
       "title": "CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning",
       "url": "http://arxiv.org/abs/2612.01209v1",
       "sent_at": "2026-12-06T03:19:45.372289+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.35299v1",
+      "source": "arxiv",
+      "title": "A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure via Quantum Singular Value Transformation",
+      "url": "http://arxiv.org/abs/2611.35299v1",
+      "sent_at": "2026-12-07T03:35:33.848226+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.40561v1",
+      "source": "arxiv",
+      "title": "Constellation Design and System Analysis for Sensing-assisted Vehicular Communications",
+      "url": "http://arxiv.org/abs/2611.40561v1",
+      "sent_at": "2026-12-07T03:35:33.848226+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.10960v1",
+      "source": "arxiv",
+      "title": "Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training",
+      "url": "http://arxiv.org/abs/2611.10960v1",
+      "sent_at": "2026-12-07T03:35:33.848226+00:00"
     }
   ]
 }
