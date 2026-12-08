@@ -4731,6 +4731,27 @@
       "title": "Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training",
       "url": "http://arxiv.org/abs/2611.10960v1",
       "sent_at": "2026-12-07T03:35:33.848226+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.11871v1",
+      "source": "arxiv",
+      "title": "Integrating Deep PPG Representations and Digital Biomarkers for Aortic Stenosis Detection with Peri-TAVI Assessment",
+      "url": "http://arxiv.org/abs/2611.11871v1",
+      "sent_at": "2026-12-08T07:48:38.601799+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.00601v1",
+      "source": "arxiv",
+      "title": "CORDIS-Track: Tracking-Aware Coordinated Resource Allocation for Distributed Cell-Free ISAC",
+      "url": "http://arxiv.org/abs/2612.00601v1",
+      "sent_at": "2026-12-08T07:48:38.601799+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2611.02563v1",
+      "source": "arxiv",
+      "title": "Energy-Efficient Tri-Hybrid Beamforming with Movable Pattern-Reconfigurable Antennas",
+      "url": "http://arxiv.org/abs/2611.02563v1",
+      "sent_at": "2026-12-08T07:48:38.601799+00:00"
     }
   ]
 }
