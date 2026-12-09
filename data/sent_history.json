@@ -4752,6 +4752,41 @@
       "title": "Energy-Efficient Tri-Hybrid Beamforming with Movable Pattern-Reconfigurable Antennas",
       "url": "http://arxiv.org/abs/2611.02563v1",
       "sent_at": "2026-12-08T07:48:38.601799+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.12248v1",
+      "source": "arxiv",
+      "title": "Grassmannian Splatting 2: A Needle Tracker Based on $\\Gr(2,4)$ Geometric Rendering",
+      "url": "http://arxiv.org/abs/2612.12248v1",
+      "sent_at": "2026-12-09T07:09:23.901351+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.13473v1",
+      "source": "arxiv",
+      "title": "ISAC Beampattern Design and Performance Tradeoffs Under Different Propagation Conditions",
+      "url": "http://arxiv.org/abs/2612.13473v1",
+      "sent_at": "2026-12-09T07:09:23.901351+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.12723v1",
+      "source": "arxiv",
+      "title": "Learned Beam Refinement for Full-Duplex Wireless Communication Systems",
+      "url": "http://arxiv.org/abs/2612.12723v1",
+      "sent_at": "2026-12-09T07:09:23.901351+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.13394v1",
+      "source": "arxiv",
+      "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+      "url": "http://arxiv.org/abs/2612.13394v1",
+      "sent_at": "2026-12-09T07:09:23.901351+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.12230v1",
+      "source": "arxiv",
+      "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+      "url": "http://arxiv.org/abs/2612.12230v1",
+      "sent_at": "2026-12-09T07:09:23.901351+00:00"
     }
   ]
 }
