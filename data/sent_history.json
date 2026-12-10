@@ -4787,6 +4787,41 @@
       "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
       "url": "http://arxiv.org/abs/2612.12230v1",
       "sent_at": "2026-12-09T07:09:23.901351+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.14780v1",
+      "source": "arxiv",
+      "title": "Coherent Pump-Probe Imaging of Contact Defects Using Unknown Pump-Induced Contact Modulation",
+      "url": "http://arxiv.org/abs/2612.14780v1",
+      "sent_at": "2026-12-10T10:47:53.632088+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.13973v1",
+      "source": "arxiv",
+      "title": "Contrast-Free Phase-Resolved Ultrasound Imaging of Myocardial Microvasculature in the Beating Heart",
+      "url": "http://arxiv.org/abs/2612.13973v1",
+      "sent_at": "2026-12-10T10:47:53.632088+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.13975v1",
+      "source": "arxiv",
+      "title": "High-Precision Analog Beamforming with Off-the-Shelf Phased Arrays",
+      "url": "http://arxiv.org/abs/2612.13975v1",
+      "sent_at": "2026-12-10T10:47:53.632088+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.15261v1",
+      "source": "arxiv",
+      "title": "Three-Dimensional High-Sensitivity Ultrasound Microvascular Imaging for Assessment of Finger-Joint Synovitis in Suspected Inflammatory Arthritis",
+      "url": "http://arxiv.org/abs/2612.15261v1",
+      "sent_at": "2026-12-10T10:47:53.632088+00:00"
+    },
+    {
+      "key": "url::http://arxiv.org/abs/2612.15184v1",
+      "source": "arxiv",
+      "title": "Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation",
+      "url": "http://arxiv.org/abs/2612.15184v1",
+      "sent_at": "2026-12-10T10:47:53.632088+00:00"
     }
   ]
 }
